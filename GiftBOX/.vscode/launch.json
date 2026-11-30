@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GiftBox JavaFX",
+            "request": "launch",
+            "mainClass": "app.GiftBoxApp",
+            "vmArgs": "--module-path C:/javafx-sdk-17.0.21/lib --add-modules javafx.controls"
+        }
+    ]
+}
